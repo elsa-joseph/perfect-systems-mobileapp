@@ -1,0 +1,48 @@
+import { StyleSheet } from 'react-native';
+import { COLORS, SPACING, RADIUS, TYPOGRAPHY } from './tokens';
+
+export const appStyles = StyleSheet.create({
+  safeArea: { flex: 1, backgroundColor: COLORS.background },
+  app: { flex: 1, backgroundColor: COLORS.background },
+  screen: { flex: 1 },
+});
+
+export const styles = StyleSheet.create({
+  page: { flex: 1, paddingHorizontal: SPACING.md, paddingTop: SPACING.md },
+  scrollContent: { paddingBottom: SPACING.xl },
+  row: { flexDirection: 'row', alignItems: 'center' },
+  between: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  logoMark: { width: 42, height: 42, borderRadius: 14, backgroundColor: COLORS.primary, alignItems: 'center', justifyContent: 'center' },
+  logoText: { color: '#FFFFFF', fontWeight: '800', fontSize: 18 },
+  brandName: { color: COLORS.text, fontSize: 16, fontWeight: '800' },
+  eyebrow: { color: COLORS.primary, fontSize: TYPOGRAPHY.caption, fontWeight: '800', letterSpacing: 1.1, textTransform: 'uppercase' },
+  title: { color: COLORS.text, fontSize: TYPOGRAPHY.title, lineHeight: 34, fontWeight: '800', marginTop: SPACING.sm },
+  heading: { color: COLORS.text, fontSize: TYPOGRAPHY.heading, fontWeight: '800' },
+  body: { color: COLORS.muted, fontSize: TYPOGRAPHY.body, lineHeight: 23 },
+  small: { color: COLORS.muted, fontSize: TYPOGRAPHY.caption, lineHeight: 18 },
+  hero: { backgroundColor: COLORS.primary, borderRadius: RADIUS.lg, padding: SPACING.lg, marginTop: SPACING.lg },
+  heroTitle: { color: '#FFFFFF', fontSize: 25, lineHeight: 31, fontWeight: '800' },
+  heroBody: { color: '#E4EEFF', fontSize: TYPOGRAPHY.body, lineHeight: 22, marginTop: SPACING.sm },
+  button: { minHeight: 48, borderRadius: RADIUS.md, backgroundColor: COLORS.accent, paddingHorizontal: SPACING.md, alignItems: 'center', justifyContent: 'center', flexDirection: 'row', gap: SPACING.sm },
+  buttonText: { color: COLORS.text, fontWeight: '800', fontSize: TYPOGRAPHY.button },
+  outlineButton: { minHeight: 46, borderRadius: RADIUS.md, borderWidth: 1, borderColor: COLORS.border, paddingHorizontal: SPACING.md, alignItems: 'center', justifyContent: 'center' },
+  outlineText: { color: COLORS.primary, fontWeight: '700', fontSize: TYPOGRAPHY.button },
+  section: { marginTop: SPACING.xl },
+  sectionHeader: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: SPACING.md },
+  card: { backgroundColor: COLORS.surface, borderRadius: RADIUS.md, borderWidth: 1, borderColor: COLORS.border, padding: SPACING.md, marginBottom: SPACING.md },
+  serviceIcon: { width: 46, height: 46, borderRadius: 14, backgroundColor: '#EAF1FF', alignItems: 'center', justifyContent: 'center', marginBottom: SPACING.md },
+  cardTitle: { color: COLORS.text, fontSize: 16, fontWeight: '800', marginBottom: SPACING.xs },
+  cardBody: { color: COLORS.muted, fontSize: 13, lineHeight: 20 },
+  stat: { flex: 1, backgroundColor: COLORS.surface, borderRadius: RADIUS.md, padding: SPACING.md, borderWidth: 1, borderColor: COLORS.border, marginRight: SPACING.sm },
+  statValue: { color: COLORS.primary, fontSize: 22, fontWeight: '800' },
+  statLabel: { color: COLORS.muted, fontSize: 11, marginTop: 4 },
+  inputLabel: { color: COLORS.text, fontWeight: '700', marginBottom: SPACING.xs, marginTop: SPACING.md },
+  input: { minHeight: 48, borderWidth: 1, borderColor: COLORS.border, backgroundColor: COLORS.surface, borderRadius: RADIUS.md, paddingHorizontal: SPACING.md, color: COLORS.text, fontSize: TYPOGRAPHY.body },
+  textArea: { minHeight: 112, textAlignVertical: 'top', paddingTop: SPACING.md },
+  nav: { flexDirection: 'row', backgroundColor: COLORS.surface, borderTopWidth: 1, borderTopColor: COLORS.border, paddingTop: SPACING.sm, paddingBottom: SPACING.sm },
+  navItem: { flex: 1, minHeight: 52, alignItems: 'center', justifyContent: 'center', gap: 4 },
+  navLabel: { fontSize: 10, color: COLORS.muted, fontWeight: '600' },
+  navLabelActive: { color: COLORS.primary, fontWeight: '800' },
+  badge: { alignSelf: 'flex-start', backgroundColor: '#EAF1FF', paddingHorizontal: 10, paddingVertical: 6, borderRadius: RADIUS.pill, marginTop: SPACING.md },
+  badgeText: { color: COLORS.primary, fontSize: 11, fontWeight: '800' },
+});
